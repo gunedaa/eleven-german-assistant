@@ -1,0 +1,394 @@
+[
+  {
+    "german": "Hallo",
+    "english": "hello",
+    "article": null,
+    "level": "A1",
+    "example": "Hallo, wie geht's?",
+    "exampleEnglish": "Hello, how are you?"
+  },
+  {
+    "german": "Tschüss",
+    "english": "bye",
+    "article": null,
+    "level": "A1",
+    "example": "Tschüss, bis morgen!",
+    "exampleEnglish": "Bye, see you tomorrow!"
+  },
+  {
+    "german": "Danke",
+    "english": "thank you",
+    "article": null,
+    "level": "A1",
+    "example": "Danke für deine Hilfe.",
+    "exampleEnglish": "Thanks for your help."
+  },
+  {
+    "german": "Bitte",
+    "english": "please / you're welcome",
+    "article": null,
+    "level": "A1",
+    "example": "Einen Kaffee, bitte.",
+    "exampleEnglish": "A coffee, please."
+  },
+  {
+    "german": "Entschuldigung",
+    "english": "excuse me / sorry",
+    "article": null,
+    "level": "A1",
+    "example": "Entschuldigung, wo ist der Bahnhof?",
+    "exampleEnglish": "Excuse me, where is the train station?"
+  },
+  {
+    "german": "Ja",
+    "english": "yes",
+    "article": null,
+    "level": "A1",
+    "example": "Ja, das stimmt.",
+    "exampleEnglish": "Yes, that's right."
+  },
+  {
+    "german": "Nein",
+    "english": "no",
+    "article": null,
+    "level": "A1",
+    "example": "Nein, danke.",
+    "exampleEnglish": "No, thank you."
+  },
+  {
+    "german": "Wasser",
+    "english": "water",
+    "article": "das",
+    "level": "A1",
+    "example": "Ich trinke Wasser.",
+    "exampleEnglish": "I drink water."
+  },
+  {
+    "german": "Brot",
+    "english": "bread",
+    "article": "das",
+    "level": "A1",
+    "example": "Das Brot ist frisch.",
+    "exampleEnglish": "The bread is fresh."
+  },
+  {
+    "german": "Milch",
+    "english": "milk",
+    "article": "die",
+    "level": "A1",
+    "example": "Ich möchte Milch im Kaffee.",
+    "exampleEnglish": "I'd like milk in my coffee."
+  },
+  {
+    "german": "Kaffee",
+    "english": "coffee",
+    "article": "der",
+    "level": "A1",
+    "example": "Der Kaffee ist heiß.",
+    "exampleEnglish": "The coffee is hot."
+  },
+  {
+    "german": "Apfel",
+    "english": "apple",
+    "article": "der",
+    "level": "A1",
+    "example": "Der Apfel ist rot.",
+    "exampleEnglish": "The apple is red."
+  },
+  {
+    "german": "Käse",
+    "english": "cheese",
+    "article": "der",
+    "level": "A1",
+    "example": "Ich esse gern Käse.",
+    "exampleEnglish": "I like eating cheese."
+  },
+  {
+    "german": "Haus",
+    "english": "house",
+    "article": "das",
+    "level": "A1",
+    "example": "Das Haus ist groß.",
+    "exampleEnglish": "The house is big."
+  },
+  {
+    "german": "Wohnung",
+    "english": "apartment",
+    "article": "die",
+    "level": "A1",
+    "example": "Meine Wohnung ist klein.",
+    "exampleEnglish": "My apartment is small."
+  },
+  {
+    "german": "Tür",
+    "english": "door",
+    "article": "die",
+    "level": "A1",
+    "example": "Bitte mach die Tür zu.",
+    "exampleEnglish": "Please close the door."
+  },
+  {
+    "german": "Fenster",
+    "english": "window",
+    "article": "das",
+    "level": "A1",
+    "example": "Das Fenster ist offen.",
+    "exampleEnglish": "The window is open."
+  },
+  {
+    "german": "Tisch",
+    "english": "table",
+    "article": "der",
+    "level": "A1",
+    "example": "Das Buch liegt auf dem Tisch.",
+    "exampleEnglish": "The book is on the table."
+  },
+  {
+    "german": "Stuhl",
+    "english": "chair",
+    "article": "der",
+    "level": "A1",
+    "example": "Der Stuhl ist bequem.",
+    "exampleEnglish": "The chair is comfortable."
+  },
+  {
+    "german": "Buch",
+    "english": "book",
+    "article": "das",
+    "level": "A1",
+    "example": "Ich lese ein Buch.",
+    "exampleEnglish": "I'm reading a book."
+  },
+  {
+    "german": "Schule",
+    "english": "school",
+    "article": "die",
+    "level": "A1",
+    "example": "Die Schule beginnt um acht.",
+    "exampleEnglish": "School starts at eight."
+  },
+  {
+    "german": "Stadt",
+    "english": "city",
+    "article": "die",
+    "level": "A1",
+    "example": "Berlin ist eine große Stadt.",
+    "exampleEnglish": "Berlin is a big city."
+  },
+  {
+    "german": "Straße",
+    "english": "street",
+    "article": "die",
+    "level": "A1",
+    "example": "Die Straße ist ruhig.",
+    "exampleEnglish": "The street is quiet."
+  },
+  {
+    "german": "Auto",
+    "english": "car",
+    "article": "das",
+    "level": "A1",
+    "example": "Das Auto ist neu.",
+    "exampleEnglish": "The car is new."
+  },
+  {
+    "german": "Zug",
+    "english": "train",
+    "article": "der",
+    "level": "A1",
+    "example": "Der Zug kommt um zehn Uhr.",
+    "exampleEnglish": "The train arrives at ten o'clock."
+  },
+  {
+    "german": "Bahnhof",
+    "english": "train station",
+    "article": "der",
+    "level": "A1",
+    "example": "Wo ist der Bahnhof?",
+    "exampleEnglish": "Where is the train station?"
+  },
+  {
+    "german": "Freund",
+    "english": "friend (male)",
+    "article": "der",
+    "level": "A1",
+    "example": "Er ist mein bester Freund.",
+    "exampleEnglish": "He is my best friend."
+  },
+  {
+    "german": "Familie",
+    "english": "family",
+    "article": "die",
+    "level": "A1",
+    "example": "Meine Familie wohnt in Köln.",
+    "exampleEnglish": "My family lives in Cologne."
+  },
+  {
+    "german": "Mutter",
+    "english": "mother",
+    "article": "die",
+    "level": "A1",
+    "example": "Meine Mutter kocht gern.",
+    "exampleEnglish": "My mother likes cooking."
+  },
+  {
+    "german": "Vater",
+    "english": "father",
+    "article": "der",
+    "level": "A1",
+    "example": "Mein Vater arbeitet viel.",
+    "exampleEnglish": "My father works a lot."
+  },
+  {
+    "german": "Kind",
+    "english": "child",
+    "article": "das",
+    "level": "A1",
+    "example": "Das Kind spielt im Garten.",
+    "exampleEnglish": "The child plays in the garden."
+  },
+  {
+    "german": "Tag",
+    "english": "day",
+    "article": "der",
+    "level": "A1",
+    "example": "Ich wünsche dir einen schönen Tag.",
+    "exampleEnglish": "I wish you a nice day."
+  },
+  {
+    "german": "Woche",
+    "english": "week",
+    "article": "die",
+    "level": "A1",
+    "example": "Die Woche hat sieben Tage.",
+    "exampleEnglish": "The week has seven days."
+  },
+  {
+    "german": "Zeit",
+    "english": "time",
+    "article": "die",
+    "level": "A1",
+    "example": "Ich habe keine Zeit.",
+    "exampleEnglish": "I don't have time."
+  },
+  {
+    "german": "sein",
+    "english": "to be",
+    "article": null,
+    "level": "A1",
+    "example": "Ich bin müde.",
+    "exampleEnglish": "I am tired."
+  },
+  {
+    "german": "haben",
+    "english": "to have",
+    "article": null,
+    "level": "A1",
+    "example": "Ich habe einen Hund.",
+    "exampleEnglish": "I have a dog."
+  },
+  {
+    "german": "gehen",
+    "english": "to go",
+    "article": null,
+    "level": "A1",
+    "example": "Wir gehen nach Hause.",
+    "exampleEnglish": "We are going home."
+  },
+  {
+    "german": "kommen",
+    "english": "to come",
+    "article": null,
+    "level": "A1",
+    "example": "Ich komme aus der Türkei.",
+    "exampleEnglish": "I come from Turkey."
+  },
+  {
+    "german": "machen",
+    "english": "to make / to do",
+    "article": null,
+    "level": "A1",
+    "example": "Was machst du heute?",
+    "exampleEnglish": "What are you doing today?"
+  },
+  {
+    "german": "essen",
+    "english": "to eat",
+    "article": null,
+    "level": "A1",
+    "example": "Wir essen um sechs Uhr.",
+    "exampleEnglish": "We eat at six o'clock."
+  },
+  {
+    "german": "trinken",
+    "english": "to drink",
+    "article": null,
+    "level": "A1",
+    "example": "Ich trinke gern Tee.",
+    "exampleEnglish": "I like drinking tea."
+  },
+  {
+    "german": "sprechen",
+    "english": "to speak",
+    "article": null,
+    "level": "A1",
+    "example": "Sprichst du Deutsch?",
+    "exampleEnglish": "Do you speak German?"
+  },
+  {
+    "german": "lernen",
+    "english": "to learn",
+    "article": null,
+    "level": "A1",
+    "example": "Ich lerne Deutsch.",
+    "exampleEnglish": "I'm learning German."
+  },
+  {
+    "german": "gut",
+    "english": "good",
+    "article": null,
+    "level": "A1",
+    "example": "Das Essen ist gut.",
+    "exampleEnglish": "The food is good."
+  },
+  {
+    "german": "schlecht",
+    "english": "bad",
+    "article": null,
+    "level": "A1",
+    "example": "Das Wetter ist schlecht.",
+    "exampleEnglish": "The weather is bad."
+  },
+  {
+    "german": "groß",
+    "english": "big / tall",
+    "article": null,
+    "level": "A1",
+    "example": "Mein Bruder ist groß.",
+    "exampleEnglish": "My brother is tall."
+  },
+  {
+    "german": "klein",
+    "english": "small",
+    "article": null,
+    "level": "A1",
+    "example": "Die Katze ist klein.",
+    "exampleEnglish": "The cat is small."
+  },
+  {
+    "german": "heute",
+    "english": "today",
+    "article": null,
+    "level": "A1",
+    "example": "Heute ist es warm.",
+    "exampleEnglish": "Today it's warm."
+  },
+  {
+    "german": "morgen",
+    "english": "tomorrow",
+    "article": null,
+    "level": "A1",
+    "example": "Morgen habe ich frei.",
+    "exampleEnglish": "Tomorrow I'm off."
+  }
+]
